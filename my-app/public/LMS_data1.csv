@@ -1,0 +1,51 @@
+user_id,password,full_name,gender,email,age,phone_number,last_login,area_of_interest,recommend_course
+1,DTqiOqsB@67,Donny Leblanc,Female,donny.leblanc@gmail.com,22,7280156172,02-10-2024 03:33,System and Network Design,Distributed Systems
+2,WZyOjIpT@66,Walter Singleton,Male,walter.singleton@gmail.com,22,8443060454,01-10-2024 13:47,Cybersecurity and Ethical Hacking,Cybersecurity Foundations
+3,LVEJMUtr@41,Lori Vinz,Female,lori.vinz@gmail.com,22,9345560236,04-10-2024 22:40,Cybersecurity and Ethical Hacking,Penetration Testing
+4,TkBDkyLo@28,Tricia Avant,Female,tricia.avant@gmail.com,20,7132435378,24-09-2024 04:46,Big Data Analytics,Introduction to Big Data
+5,RxtvxuKd@31,Richard Flora,Male,richard.flora@gmail.com,19,9111369971,10-10-2024 16:46,Cybersecurity and Ethical Hacking,Penetration Testing
+6,BXiCHqCv@67,Brent Grayson,Male,brent.grayson@gmail.com,22,8997706892,25-09-2024 17:23,Database and Database Management,SQL Fundamentals
+7,PCOPZYdL@62,Patricia Moya,Female,patricia.moya@gmail.com,19,6735791467,10-10-2024 19:58,AIML,Neural Networks and Deep Learning
+8,PHiyDeow@03,Patricia Howard,Female,patricia.howard@gmail.com,22,9148388489,26-09-2024 02:15,Big Data Analytics,Data Visualization with Python
+9,JvFOoVlB@32,John Donaldson,Male,john.donaldson@gmail.com,21,7158820731,15-09-2024 06:14,Cybersecurity and Ethical Hacking,Ethical Hacking
+10,BayHBvHg@16,Betty Guymon,Female,betty.guymon@gmail.com,18,7255034199,23-09-2024 15:18,Database and Database Management,SQL Fundamentals
+11,LWjMktSB@05,Larry White,Male,larry.white@gmail.com,18,8270805859,08-10-2024 17:40,System and Network Design,Network Security
+12,DoBqYnBh@07,Delores Elder,Female,delores.elder@gmail.com,18,7289307949,06-10-2024 12:50,AIML,Neural Networks and Deep Learning
+13,SHxUJCGm@59,Sue Willis,Female,sue.willis@gmail.com,22,9747163193,18-09-2024 22:40,Cybersecurity and Ethical Hacking,Ethical Hacking
+14,LaQWiEto@11,Linda Condren,Female,linda.condren@gmail.com,19,8704199063,24-09-2024 09:42,Big Data Analytics,Introduction to Big Data
+15,SlHvRTYk@84,Stephen Mumford,Male,stephen.mumford@gmail.com,19,8706427255,16-09-2024 21:26,System and Network Design,Distributed Systems
+16,EogPvfpm@14,Elizabeth Hicks,Female,elizabeth.hicks@gmail.com,21,7259617164,02-10-2024 15:49,System and Network Design,Cloud Infrastructure Design
+17,EODCWvir@01,Edward Hills,Male,edward.hills@gmail.com,22,8335262481,07-10-2024 05:24,System and Network Design,Network Security
+18,AOErfAgI@27,Arthur Updike,Male,arthur.updike@gmail.com,21,9242135284,20-09-2024 00:42,Cybersecurity and Ethical Hacking,Penetration Testing
+19,CMONuDEi@32,Crystal Cole,Female,crystal.cole@gmail.com,19,7921795784,12-09-2024 09:53,Cybersecurity and Ethical Hacking,Penetration Testing
+20,CBuRDhcY@48,Carlos Wolfinger,Male,carlos.wolfinger@gmail.com,21,9742142599,12-10-2024 06:01,Programming and Software Development,Python Basics
+21,MVRREmYF@59,Mike Hollenbeck,Male,mike.hollenbeck@gmail.com,21,6351921441,04-10-2024 01:25,Cybersecurity and Ethical Hacking,Ethical Hacking
+22,RGLfQVEy@05,Ronald Burton,Male,ronald.burton@gmail.com,19,7329964296,07-10-2024 06:01,Database and Database Management,NoSQL Databases
+23,KZQASuJw@19,Kristi Mclean,Female,kristi.mclean@gmail.com,22,7612916517,09-10-2024 11:03,Cybersecurity and Ethical Hacking,Cybersecurity Foundations
+24,RyNxlOnm@10,Robert Walter,Male,robert.walter@gmail.com,21,6427714332,08-10-2024 14:19,AIML,Neural Networks and Deep Learning
+25,GahYjVsA@82,Gabriel White,Male,gabriel.white@gmail.com,21,8485998757,09-10-2024 15:30,Database and Database Management,Database Administration
+26,PgFmFIRI@01,Princess Vetter,Female,princess.vetter@gmail.com,19,6966861603,06-10-2024 18:15,Database and Database Management,Database Administration
+27,BNUCxlxo@82,Bradley Bowthorpe,Male,bradley.bowthorpe@gmail.com,19,7341896622,04-10-2024 18:02,Big Data Analytics,Data Visualization with Python
+28,ENHfUpma@20,Elaine Mckeon,Female,elaine.mckeon@gmail.com,20,7964164423,13-09-2024 20:08,Cybersecurity and Ethical Hacking,Penetration Testing
+29,BrqrdJfD@57,Betty Hartman,Female,betty.hartman@gmail.com,19,6467227607,04-10-2024 22:33,Programming and Software Development,Java for Beginners
+30,KciHYPfP@39,Karen Mcmahon,Female,karen.mcmahon@gmail.com,21,8205826558,15-09-2024 15:06,System and Network Design,Distributed Systems
+31,BIgUMizK@18,Bertha Hunnings,Female,bertha.hunnings@gmail.com,21,7459137388,10-10-2024 14:27,Database and Database Management,Database Administration
+32,CfyCHcDR@47,Charles Cervantes,Male,charles.cervantes@gmail.com,18,8124815020,11-10-2024 12:28,Cybersecurity and Ethical Hacking,Penetration Testing
+33,CopBoyCY@79,Cris Miesch,Male,cris.miesch@gmail.com,18,9406990870,25-09-2024 16:55,Database and Database Management,SQL Fundamentals
+34,CMnFdrkc@63,Carol Jarvis,Female,carol.jarvis@gmail.com,19,9379071879,03-10-2024 08:01,Database and Database Management,Database Administration
+35,JrUsaJly@94,Juan Viloria,Male,juan.viloria@gmail.com,21,9629664785,24-09-2024 03:22,Database and Database Management,NoSQL Databases
+36,KVbEfLtT@42,Kelly Raglin,Female,kelly.raglin@gmail.com,21,8094228323,23-09-2024 07:25,Big Data Analytics,Data Analytics
+37,DHClRpNk@24,Daphne Preston,Female,daphne.preston@gmail.com,20,7913370066,08-10-2024 01:22,Cybersecurity and Ethical Hacking,Ethical Hacking
+38,GbQVuEse@52,Grant Mccann,Male,grant.mccann@gmail.com,19,6980456694,09-10-2024 00:00,Cybersecurity and Ethical Hacking,Ethical Hacking
+39,LftuCsdn@61,Lonnie Troublefield,Female,lonnie.troublefield@gmail.com,20,6281733262,04-10-2024 04:11,System and Network Design,Network Security
+40,MORYAzSy@58,Mary Carr,Female,mary.carr@gmail.com,20,9779786657,27-09-2024 00:00,Big Data Analytics,Introduction to Big Data
+41,KlYGlpBT@81,Karen Wells,Female,karen.wells@gmail.com,22,8708522569,10-10-2024 12:55,Big Data Analytics,Data Analytics
+42,SjFvnbGx@78,Susan Liff,Female,susan.liff@gmail.com,19,8703752432,22-09-2024 21:30,Database and Database Management,Database Administration
+43,RAZKmyyX@57,Regina Hayes,Female,regina.hayes@gmail.com,22,7124521648,11-10-2024 21:33,Programming and Software Development,Java for Beginners
+44,DTmFfSwj@61,David Patterson,Male,david.patterson@gmail.com,21,7622792346,29-09-2024 16:05,Big Data Analytics,Introduction to Big Data
+45,EewMeJnp@99,Elwood Jette,Male,elwood.jette@gmail.com,21,9145299016,22-09-2024 06:40,Programming and Software Development,Intro to Web
+46,LFDzAUSm@45,Linda Thatcher,Female,linda.thatcher@gmail.com,20,7610408889,07-10-2024 11:32,Programming and Software Development,Intro to Web
+47,DvxssJyz@86,Dennis Tran,Male,dennis.tran@gmail.com,22,6504986550,17-09-2024 10:27,Programming and Software Development,Python Basics
+48,AuulFpyl@54,Anna Slade,Female,anna.slade@gmail.com,21,6551314050,02-10-2024 02:25,Programming and Software Development,Intro to Web
+49,LKZRLdyb@18,Larry Ray,Male,larry.ray@gmail.com,18,6685765972,21-09-2024 15:39,Big Data Analytics,Hadoop and Spark
+50,JbEptEEZ@58,James Beverly,Male,james.beverly@gmail.com,18,8713001637,27-09-2024 17:53,AIML,Neural Networks and Deep Learning

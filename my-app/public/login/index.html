@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login</title>
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/css/bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="./images/favicon.png" type="image/x-icon">
+</head>
+<body>
+  <div class="container mt-25">
+    <h2>Login</h2>
+    <form id="loginForm" action="/login" method="POST">
+      <div class="form-group">
+        <input type="email" id="email" name="email" placeholder=" " required>
+        <label for="email">Email Address</label>
+        <div class="error" id="emailError" style="display: none;">Enter a valid email address.</div>
+      </div>
+    
+      <div class="form-group">
+        <input type="password" id="password" name="password" placeholder=" " required>
+        <label for="password">Password</label>
+        <div class="error" id="passwordError" style="display: none;">Password must be at least 8 characters long.</div>
+      </div>
+    
+      <div class="form-group">
+        <input type="password" id="confirmPassword" name="confirmPassword" placeholder=" " required>
+        <label for="confirmPassword">Confirm Password</label>
+        <div class="error" id="confirmPasswordError" style="display: none;">Passwords do not match.</div>
+      </div>
+    
+      <button type="submit">Login</button>
+    </form>
+    
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

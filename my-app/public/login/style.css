@@ -1,0 +1,142 @@
+/* General body styling */
+body {
+    background: url('/login.png') no-repeat center center fixed;
+    background-size: cover;
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* Glassmorphic container styling */
+  .container {
+    max-width: 500px;
+    background: rgba(255, 255, 255, 0.2);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+    backdrop-filter: blur(1px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    margin: 100px auto;
+    color: #fff;
+    transition: transform 0.3s ease;
+  }
+  
+  /* Lift up the form slightly on hover */
+  .container:hover {
+    transform: translateY(-5px);
+  }
+  
+  h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #fff;
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 1px;
+  }
+  
+  /* Floating label style */
+  .form-group {
+    position: relative;
+    margin-bottom: 30px;
+  }
+  
+  .form-group input {
+    width: 100%;
+    padding: 15px 20px;
+    background: rgba(255, 255, 255, 0.7);
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    color: #333;
+    transition: all 0.3s ease;
+  }
+  
+  .form-group label {
+    position: absolute;
+    top: 50%;
+    left: 20px;
+    transform: translateY(-50%);
+    font-size: 16px;
+    color: black;
+    pointer-events: none;
+    transition: 0.3s ease;
+  }
+  
+  /* Floating label effect - larger and bolder when active */
+  .form-group input:focus + label,
+  .form-group input:not(:placeholder-shown) + label {
+    top: -15px;
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.9);
+  }
+  
+  .form-group input:focus {
+    background: rgba(255, 255, 255, 1);
+    box-shadow: 0 0 8px rgba(255, 255, 255, 0.8);
+    outline: none;
+  }
+  
+  /* Placeholder styling */
+  ::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 14px;
+  }
+  
+  /* Button styles */
+  button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #FF512F 0%, #DD2476 100%);
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    transition: background 0.3s ease, transform 0.3s ease;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    background: linear-gradient(135deg, #DD2476 0%, #FF512F 100%);
+    transform: translateY(-3px);
+  }
+  
+  /* Error styling */
+  .error {
+    color: red;
+    font-size: 14px;
+    margin-top: 5px;
+    display: none; /* Hidden initially */
+    animation: shake 0.3s ease; /* Shake effect when an error occurs */
+  }
+  
+  /* Shake animation for error feedback */
+  @keyframes shake {
+    0%, 100% {
+      transform: translateX(0);
+    }
+    25% {
+      transform: translateX(-5px);
+    }
+    50% {
+      transform: translateX(5px);
+    }
+    75% {
+      transform: translateX(-5px);
+    }
+  }
+  
+  /* Responsive styles for mobile view */
+  @media (max-width: 768px) {
+    .container {
+      max-width: 90%;
+      padding: 25px;
+    }
+  
+    h2 {
+      font-size: 22px;
+    }
+  }
+  
